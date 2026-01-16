@@ -1,0 +1,242 @@
+*{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+}
+a{
+    text-decoration: none;
+}
+.navbar{
+    height: 50px;
+    width: 100%;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navlogo{
+    height: 40px;
+    width: 100px;
+    background: url("./amazon1.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.hoverme {
+    border: 2px solid black;
+}
+
+.hoverme:hover {
+    border: 2px solid rgb(201, 154, 0);
+    border-radius: 2px;
+}
+
+.inputs {
+    height: 30px;
+    margin-left: 10px;
+    border-radius: 2px;
+    width: 500px;
+    background-color: white;
+    display: flex;
+}
+
+#categories {
+    border: none;
+    outline: none;
+}
+
+.input-search {
+    border: none;
+    flex-grow: 1;
+}
+
+.btn-search {
+    background-color: chocolate;
+    border: none;
+}
+.address p{
+    font-size: 12px;
+    width: 60px;
+    color: white;
+}
+.icon{
+    display: flex ;
+    color: white;
+}
+.icon p{
+    font-size: 14px;
+}
+.address:hover{
+    border:2px solid white;
+}
+.lang{
+    width: 60px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    border: 2px transparent;
+}
+.lang:hover{
+    border:2px solid white;
+    border-radius: 4px;
+}
+
+.flag{
+    color: white;
+    display: flex;
+   
+}
+#L{
+    border: none;
+    color: white;
+    background-color: black;
+}
+.account{
+    color: white;
+    height: 40px;
+
+}
+.account p{
+    font-size: 12px;
+    margin-left: 5px;
+    
+}
+#acc{
+    background-color: black;
+    color: white;
+    border:none;
+    font-weight: bolder;
+}
+.account:hover{
+    border: 2px solid white;
+}
+.order{
+    color: white;
+}
+#return{
+    font-size: 12px;
+}
+#order{
+    font-size: 14px;
+    font-weight: bolder;
+}
+.order:hover{
+    border:2px solid white;
+    border-radius: 4px;
+}
+.cart{
+    color: white;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.cart:hover{
+    border:2px solid white;
+}
+
+.panel{
+    color: white;
+    background-color: rgb(43, 49, 59);
+    height: 30px;
+    display: flex;
+    align-items: center;
+}
+.opss a{
+    text-decoration: none;
+    color: white;
+    height: 25px;
+    margin-left: 10px;
+}
+.opss a:hover{
+    border:1px solid white;
+    border-radius: 2px;
+}
+.menu{
+    margin-left: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+/**header ends**/
+
+.back{
+    background-image: url(back.jpg);
+    background-size: cover;
+    height: 400px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.goto{
+    height: 40px;
+    width: 95%;
+    background-color: white;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    color: black;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+.box{
+    
+    height: 400px;
+    width: 335px;
+    background-color: rgb(247, 247, 252);
+    margin-left: 10px;
+    margin-top:10px;
+    margin-right:10px;
+  
+}
+.pc{
+    margin-right: 23px;
+    margin-left: 23px;
+    height: 320px;
+    width: 275px;
+    margin-top: 10px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: px;
+}
+.hedding{
+    margin-top: 10px;
+    text-align: center;
+    font-size: 21px;
+    font-weight: bold;
+}
+#see{
+    margin-left: 22px;
+}
+
+.btt{
+    background-color: rgb(49, 71, 109);
+    height: 60px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.fcon{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(28, 36, 49);
+    color: white;
+}
+li{
+    margin-top: 10px;
+    list-style: none;
+}
+.fcon a{
+    color: white;
+}
+.know{
+    margin-top: 20px;
+}
